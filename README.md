@@ -160,6 +160,14 @@ This commit fixes a UI bug in the Settings menu where navigation items were inco
 
 Resolved a CSS layout issue in the Settings menu caused by the overly broad `div[class^="SettingGroup-"] label` selector. This selector inadvertently applied container styles to menu list items, breaking their flex layout. The fix removes this rule entirely and adds specific styles for `div[class*="ListItemContent"]` to enforce `display: flex` and for `.ant-typography` to prevent text truncation, fully restoring the intended horizontal menu design.
 
+## 5 Agent and Knowledge Base sidebars
+
+Issue: In Cherry Studio's Agent and Knowledge Base sidebars, icons and text were displaying vertically stacked instead of horizontally aligned, and text was being truncated with "..." ellipsis.
+
+Root Cause: Overly broad CSS selector div[class*="ListItemContainer-"] div was forcing display: block !important on all child elements, breaking the intended flexbox layout.
+
+The repair file can be found in CherryYou patch version-v06.css.
+
 
 
 > If any of the CSS code sources cited in the Cherry-Blossom-CSS project are incorrect, original authors are encouraged to contact this project via a Github issue. Once credible information and evidence are provided, any citation errors will be corrected immediately.

@@ -1,3 +1,5 @@
+
+
 # Cherry-Blossom-CSS
 A collection of refined and bug-fixed community themes for Cherry Studio.
 
@@ -33,7 +35,7 @@ The location of the fixed code:
 
 Explanation of the fixes in this project:
 
-The main issue addressed is "font selection," with the primary modification being the font itself. In this project, MiSans by Xiaomi is given priority—if your computer doesn't have MiSans installed, it will use Microsoft YaHei instead. So, to use the font in this patched version, you’ll need to have the MiSans font installed on your computer.
+The main issue addressed is "font selection," with the primary modification being the font itself. In this project, `MiSans Regular` by Xiaomi is given priority—if your computer doesn't have it installed, it will use `MiSans` first, then Microsoft YaHei. So, to use the font in this patched version, you’ll need to have the MiSans font installed on your computer.
 
 This patched version has only been thoroughly tested in dark mode.
 
@@ -171,8 +173,3 @@ The repair file can be found in CherryYou patch version-v06.css.
 
 
 > If any of the CSS code sources cited in the Cherry-Blossom-CSS project are incorrect, original authors are encouraged to contact this project via a Github issue. Once credible information and evidence are provided, any citation errors will be corrected immediately.
-
-
-
-
-
